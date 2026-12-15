@@ -1,11 +1,9 @@
 ---
 title: "Travel and Lodging"
-draft: yes
+
 ---
 
-[To see a finished example of this page, open https://policyprocessresearch.org/2026/travel-and-lodging/]
 
-[To publish: replace everything in square brackets, delete these notes, then delete the line "draft: yes" above.]
 
 ## Traveling to Toronto
 
