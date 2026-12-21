@@ -11,7 +11,7 @@ title: "Travel and Lodging"
 
 ## Getting around
 
-[Public transit, walking distances, parking.]
+[Public transit, ebike, walking distances, parking.]
 
 ## Entering Canada
 
